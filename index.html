@@ -3,163 +3,209 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Pavani Shetty | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Pavani Shetty</h1>
-        <p>Aspiring Software Engineer</p>
-        
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand">
+                <span class="brand-name">Pavani Shetty</span>
+                <span class="brand-role">Aspiring Software Engineer</span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
     <main>
         <!-- Home Section -->
-        <section id="home">
-            <h2 id="welcome-message">Hi, I'm Pavani Shetty 👋</h2>
-            <button id="change-message" type="button">Click Me!</button>
-            <h3>Aspiring Software Engineer</h3>
-            <p>
-                I am an Information Science and Engineering student passionate about
-                software development, problem-solving, and learning new technologies.
-            </p>
-            <a href="#projects">View My Projects</a>
+        <section id="home" class="hero-section">
+            <div class="container hero-content">
+                <p class="hero-role">Aspiring Software Engineer</p>
+                <h1 id="welcome-message">Hi, I'm Pavani Shetty 👋</h1>
+                <p class="hero-description">
+                    I am an Information Science and Engineering student passionate about
+                    software development, problem-solving, and learning new technologies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <button id="change-message" type="button" class="btn btn-secondary">Click Me!</button>
+                </div>
+            </div>
         </section>
+
         <!-- About Section -->
-        <section id="about">
-            <h2>About Me</h2>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
 
-            <p>
-                I am a 3rd year Information Science and Engineering student at
-                KLS Gogte Institute of Technology, Belagavi, with a strong interest
-                in technology and software development.
-            </p>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a 3rd year Information Science and Engineering student at
+                            KLS Gogte Institute of Technology, Belagavi, with a strong interest
+                            in technology and software development.
+                        </p>
 
-            <p>
-                I enjoy problem-solving and exploring areas such as web development,
-                software development, artificial intelligence, and databases.
-                I am always curious to learn how technology can be used to build
-                useful and innovative solutions.
-            </p>
+                        <p>
+                            I enjoy problem-solving and exploring areas such as web development,
+                            software development, artificial intelligence, and databases.
+                            I am always curious to learn how technology can be used to build
+                            useful and innovative solutions.
+                        </p>
 
-            <p>
-                Currently, I am learning JavaScript and strengthening my development
-                and problem-solving skills. My goal is to grow as a
-                <strong>Software Engineer / Web Developer</strong> and build
-                meaningful projects along the way.
-            </p>
+                        <p>
+                            Currently, I am learning JavaScript and strengthening my development
+                            and problem-solving skills. My goal is to grow as a
+                            <strong>Software Engineer / Web Developer</strong> and build
+                            meaningful projects along the way.
+                        </p>
+                    </div>
 
-            <div class="about-highlight">
-                <h3>Currently Learning</h3>
-                <p>JavaScript</p>
+                    <aside class="about-highlight card">
+                        <span class="highlight-label">Focus Area</span>
+                        <h3>Currently Learning</h3>
+                        <p class="highlight-value">JavaScript</p>
+                    </aside>
+                </div>
             </div>
         </section>
+
         <!-- Skills Section -->
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="skills-container">
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
 
-                <div class="skill-card">
-                    <h3>Programming Languages</h3>
-                    <p>C</p>
-                    <p>C++</p>
-                    <p>Java</p>
-                    <p>Python</p>
+                <div class="skills-container">
+                    <div class="skill-card card">
+                        <h3>Programming Languages</h3>
+                        <ul class="skill-list">
+                            <li>C</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                            <li>Python</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card card">
+                        <h3>Web Development</h3>
+                        <ul class="skill-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript <span class="skill-note">(Learning)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card card">
+                        <h3>Database</h3>
+                        <ul class="skill-list">
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card card">
+                        <h3>Version Control</h3>
+                        <ul class="skill-list">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
                 </div>
-
-                <div class="skill-card">
-                    <h3>Web Development</h3>
-                    <p>HTML</p>
-                    <p>CSS</p>
-                    <p>JavaScript <span>(Learning)</span></p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Database</h3>
-                    <p>SQL</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Version Control</h3>
-                    <p>Git</p>
-                    <p>GitHub</p>
-                </div>
-
             </div>
         </section>
+
         <!-- Projects Section -->
-        <section id="projects">
-            <h2>Projects</h2>
-            <p>Here are some of the projects I've worked on:</p>
-            <div class="projects-container">
-                <div class="project-card">
-                    <h3>Personal Portfolio Website</h3>
-                    <p>A personal portfolio website built from scratch to showcase my skills, projects, learning journey, and contact information.</p>
-                    <p><strong>Technologies:</strong> HTML, CSS</p>
-                    <a href="https://github.com/pavaniishetty/portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </div>
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-subtitle">Here are some of the projects I've worked on:</p>
 
-                <div class="project-card">
-                    <h3>JavaScript Project</h3>
-                    <span class="project-status">Planned</span>
-                    <p>
-                        An interactive web project that I will build while learning
-                        JavaScript and strengthening my frontend development skills.
-                    </p>
-                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-                </div>
+                <div class="projects-container">
+                    <article class="project-card card">
+                        <div class="project-header">
+                            <h3>Personal Portfolio Website</h3>
+                        </div>
+                        <p class="project-description">
+                            A personal portfolio website built from scratch to showcase my skills,
+                            projects, learning journey, and contact information.
+                        </p>
+                        <div class="project-footer">
+                            <p class="project-tech"><strong>Technologies:</strong> HTML, CSS</p>
+                            <a href="https://github.com/pavaniishetty/portfolio" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                        </div>
+                    </article>
 
-                <div class="project-card">
-                    <h3>Python & SQL Project</h3>
-                    <span class="project-status">Planned</span>
-                    <p>
-                        A data-focused project that I will build using Python and SQL
-                        to strengthen my programming and database skills.
-                    </p>
-                    <p><strong>Technologies:</strong> Python, SQL</p>
-                </div>
+                    <article class="project-card card">
+                        <div class="project-header">
+                            <h3>JavaScript Project</h3>
+                            <span class="project-status">Planned</span>
+                        </div>
+                        <p class="project-description">
+                            An interactive web project that I will build while learning
+                            JavaScript and strengthening my frontend development skills.
+                        </p>
+                        <div class="project-footer">
+                            <p class="project-tech"><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </article>
 
+                    <article class="project-card card">
+                        <div class="project-header">
+                            <h3>Python &amp; SQL Project</h3>
+                            <span class="project-status">Planned</span>
+                        </div>
+                        <p class="project-description">
+                            A data-focused project that I will build using Python and SQL
+                            to strengthen my programming and database skills.
+                        </p>
+                        <div class="project-footer">
+                            <p class="project-tech"><strong>Technologies:</strong> Python, SQL</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
+
         <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact</h2>
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-subtitle">
+                    I'm always open to connecting, learning, and exploring new
+                    opportunities. Feel free to reach out!
+                </p>
 
-            <p>
-                I'm always open to connecting, learning, and exploring new
-                opportunities. Feel free to reach out!
-            </p>
+                <div class="contact-grid">
+                    <a href="mailto:pavanishetty22@gmail.com" class="contact-card card">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">pavanishetty22@gmail.com</span>
+                    </a>
 
-            <p>
-                <strong>Email:</strong>
-                <a href="mailto:pavanishetty22@gmail.com">pavanishetty22@gmail.com</a>
-            </p>
+                    <a href="https://github.com/pavaniishetty" target="_blank" rel="noopener noreferrer" class="contact-card card">
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">github.com/pavaniishetty</span>
+                    </a>
 
-            <p>
-                <strong>GitHub:</strong>
-                <a href="https://github.com/pavaniishetty" target="_blank" rel="noopener noreferrer">
-                    github.com/pavaniishetty
-                </a>
-            </p>
-
-            <p>
-                <strong>LinkedIn:</strong>
-                <a href="https://www.linkedin.com/in/pavani-shetty" target="_blank" rel="noopener noreferrer">
-                    linkedin.com/in/pavani-shetty
-                </a>
-            </p>
+                    <a href="https://www.linkedin.com/in/pavani-shetty" target="_blank" rel="noopener noreferrer" class="contact-card card">
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">linkedin.com/in/pavani-shetty</span>
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>© 2026 Pavani Shetty. Built with HTML & CSS.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Pavani Shetty. Built with HTML &amp; CSS.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
